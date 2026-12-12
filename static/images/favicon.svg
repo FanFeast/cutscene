@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <rect width="64" height="64" rx="14" fill="#1f3b63"/>
+  <!-- buildings -->
+  <rect x="30" y="30" width="10" height="22" fill="#f2c14e"/>
+  <rect x="42" y="22" width="12" height="30" fill="#e07a5f"/>
+  <!-- camera and its view cone -->
+  <path d="M14 18 L38 24 L38 40 L14 30 Z" fill="#ffffff" fill-opacity="0.25"/>
+  <circle cx="14" cy="22" r="6" fill="#ffffff"/>
+  <circle cx="14" cy="22" r="2.5" fill="#1f3b63"/>
+</svg>
